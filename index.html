@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Online Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- jQuery CDN -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="container">
+        <h2>Online Application / Registration Form</h2>
+        <form action="submit.php" method="POST" id="regForm">
+            <label>Full Name:</label>
+            <input type="text" name="fullname" id="fullname" required>
+
+            <label>Email:</label>
+            <input type="email" name="email" id="email" required>
+
+            <label>Phone Number:</label>
+            <input type="text" name="phone" id="phone" required>
+
+            <label>Select Course:</label>
+            <select name="course">
+                <option value="BCA">BCA</option>
+                <option value="BBA">BBA</option>
+                <option value="B.Sc">B.Sc</option>
+                <option value="Engineering">Engineering</option>
+            </select>
+
+            <label>Gender:</label>
+            <input type="radio" name="gender" value="Male" required> Male
+            <input type="radio" name="gender" value="Female"> Female
+            <input type="radio" name="gender" value="Other"> Other
+
+            <label>Address:</label>
+            <textarea name="address" rows="3" required></textarea>
+
+            <button type="submit">Submit Application</button>
+        </form>
+    </div>
+</body>
+</html>
